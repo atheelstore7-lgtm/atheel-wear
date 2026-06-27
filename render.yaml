@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: atheel-wear-fullstack
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install --omit=dev
+    startCommand: node backend/server.js
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: ALLOWED_ORIGIN
+        value: '*'

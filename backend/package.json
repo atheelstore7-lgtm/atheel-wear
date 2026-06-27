@@ -1,0 +1,14 @@
+{
+  "name": "atheel-wear-api",
+  "version": "1.0.0",
+  "description": "Dependency-free Node backend for Atheel Wear e-commerce.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "PORT=4000 ADMIN_TOKEN=atheel-admin-2026 node server.js",
+    "test": "node tests/smoke.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["ecommerce", "fashion", "node", "api"],
+  "license": "MIT"
+}

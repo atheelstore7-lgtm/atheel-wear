@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111111" />
+  <title>Atheel Wear | Hoodies, T-Shirts, Shirts, Printing & Tailoring</title>
+  <meta name="description" content="Atheel Wear is a modern clothing store for hoodies, t-shirts, shirts, custom printing, and tailoring services in Egypt." />
+  <meta property="og:title" content="Atheel Wear" />
+  <meta property="og:description" content="Premium everyday clothing, custom printing, and tailoring services." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Atheel Wear","description":"Clothing store for hoodies, t-shirts, shirts, printing and tailoring","paymentAccepted":"Cash, Credit Card","currenciesAccepted":"EGP"}</script>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Free shipping over <b class="free-threshold">EGP 1,400</b> · Cash on delivery · 14-day eligible returns</span><a href="#custom">Custom printing & tailoring requests</a></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">AW</span><span>Atheel Wear</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#shop">Shop</a><a href="#shop" data-filter-category="Hoodies">Hoodies</a><a href="#shop" data-filter-category="T-Shirts">T-Shirts</a><a href="#shop" data-filter-category="Shirts">Shirts</a><a href="#custom">Printing & Tailoring</a><a href="#sale">Sale</a><a href="#policies">Delivery</a>
+      </nav>
+      <div class="nav-actions"><button class="icon-btn mobile-toggle" data-mobile-toggle>Menu</button><a class="pill-btn" href="admin.html">Admin</a><button class="icon-btn" data-cart-open>Bag <span class="cart-count">0</span></button></div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">New Egyptian streetwear store</span>
+          <h1>Wear it. Print it. Tailor it.</h1>
+          <p>Atheel Wear brings together essential hoodies, premium t-shirts, sharp shirts, custom printing, and general tailoring in one clean shopping experience.</p>
+          <div class="hero-actions"><a class="btn" href="#shop">Shop Collection</a><a class="btn secondary" href="#custom">Start Custom Request</a></div>
+          <div class="trust-strip">
+            <div class="trust-item"><b>COD</b><span>Cash on delivery</span></div>
+            <div class="trust-item"><b>Fast</b><span>Cairo/Giza 1-3 days</span></div>
+            <div class="trust-item"><b>14 Days</b><span>Eligible returns</span></div>
+            <div class="trust-item"><b>Custom</b><span>Printing & tailoring</span></div>
+          </div>
+        </div>
+        <div class="hero-card"><img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=1400&q=80" alt="Atheel Wear fashion editorial"><div class="hero-badge"><strong>Drop 01: Street Essentials</strong><span>Hoodies, boxy tees, Oxford shirts, and print-ready basics.</span></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Shop by need</span><h2>Clear categories convert better.</h2></div><p>Inspired by successful Egyptian fashion stores: direct categories, visible offers, simple product discovery, and clear service promises.</p></div>
+        <div class="category-grid">
+          <a class="category-card" href="#shop" data-filter-category="Hoodies"><div><h3>Hoodies</h3><p>Fleece, oversized, and print-ready.</p></div><span>Shop now →</span></a>
+          <a class="category-card" href="#shop" data-filter-category="T-Shirts"><div><h3>T-Shirts</h3><p>Premium cotton basics and custom tees.</p></div><span>Shop now →</span></a>
+          <a class="category-card" href="#shop" data-filter-category="Shirts"><div><h3>Shirts</h3><p>Oxford, linen, cropped and smart casual.</p></div><span>Shop now →</span></a>
+          <a class="category-card" href="#custom"><div><h3>Printing & Tailoring</h3><p>Custom work reviewed before confirmation.</p></div><span>Request quote →</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Best Sellers</span><h2>Ready-to-sell products.</h2></div><a class="btn secondary" href="#shop">View all</a></div>
+        <div class="product-grid" id="featuredProducts"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sale">
+      <div class="container">
+        <div class="banner"><div><span class="eyebrow" style="color:#e9c7b4">Season sale</span><h2>Old price, new reason to buy.</h2><p>Discount badges, old/new price display, and a dedicated sale area are essential for fashion conversion.</p></div><a class="btn accent" href="#shop" data-filter-sale>Shop Sale</a></div>
+        <div class="product-grid mt" id="saleProducts"></div>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">Full collection</span><h2>Shop Atheel Wear</h2></div><p id="resultCount">0 items</p></div>
+        <div class="shop-layout">
+          <aside class="filters">
+            <h3>Filters</h3>
+            <div class="filter-group"><div class="field"><label>Search</label><input id="searchInput" class="search-input" placeholder="hoodie, shirt, print..." /></div></div>
+            <div class="filter-group"><div class="field"><label>Category</label><select id="categoryFilter"><option value="">All</option><option>Hoodies</option><option>T-Shirts</option><option>Shirts</option><option>Printing</option><option>Tailoring</option></select></div></div>
+            <div class="filter-group"><div class="field"><label>Gender</label><select id="genderFilter"><option value="">All</option><option>Men</option><option>Women</option><option>Unisex</option><option>Service</option></select></div></div>
+            <div class="filter-group"><label><input id="saleOnly" type="checkbox" /> Sale only</label></div>
+            <div class="filter-group"><div class="field"><label>Sort</label><select id="sortFilter"><option value="featured">Featured</option><option value="new">Newest</option><option value="rating">Top rated</option><option value="price-asc">Price low to high</option><option value="price-desc">Price high to low</option></select></div></div>
+          </aside>
+          <div><div class="product-grid" id="shopProducts"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="custom">
+      <div class="container checkout-grid">
+        <div class="panel">
+          <span class="eyebrow">Custom studio</span><h2>Printing & tailoring request</h2>
+          <p class="muted">Use this form for hoodie/t-shirt printing, logo placement, bulk orders, resizing, shortening, repairs, or general tailoring.</p>
+          <form id="quoteForm">
+            <div class="two-col"><div class="field"><label>Name</label><input name="name" required /></div><div class="field"><label>Phone</label><input name="phone" required /></div></div>
+            <div class="two-col"><div class="field"><label>Email</label><input name="email" type="email" /></div><div class="field"><label>Service</label><select name="service" required><option>Custom Printing</option><option>Tailoring / Alteration</option><option>Bulk Order</option><option>Brand Merchandise</option></select></div></div>
+            <div class="two-col"><div class="field"><label>Quantity</label><input name="qty" type="number" min="1" value="1" /></div><div class="field"><label>Deadline</label><input name="deadline" type="date" /></div></div>
+            <div class="field"><label>Details</label><textarea id="quoteDetails" name="details" placeholder="Write sizes, colors, print place, measurements, fabric notes..."></textarea></div>
+            <button class="btn" type="submit">Submit request for review</button>
+          </form>
+        </div>
+        <div class="panel"><h3>How custom orders work</h3><p class="muted">1. You send request.<br>2. We review design/measurements.<br>3. We confirm price and deadline.<br>4. Order starts after approval.</p><hr><h3>Recommended details</h3><p class="muted">For printing: file type, print size, front/back, quantity. For tailoring: exact measurements, garment photos, required adjustment.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="checkout">
+      <div class="container checkout-grid">
+        <div class="panel"><span class="eyebrow">Checkout</span><h2>Complete your order</h2><form id="checkoutForm"><div class="two-col"><div class="field"><label>Name</label><input name="name" required></div><div class="field"><label>Phone</label><input name="phone" required></div></div><div class="two-col"><div class="field"><label>Email</label><input name="email" type="email"></div><div class="field"><label>City</label><input name="city" required placeholder="Cairo, Giza..."></div></div><div class="field"><label>Address</label><textarea name="address" required></textarea></div><div class="field"><label>Notes</label><textarea name="notes" placeholder="Preferred delivery time, custom notes..."></textarea></div><div class="field"><label>Payment</label><select name="paymentMethod"><option>Cash on Delivery</option><option>Card on delivery / upon confirmation</option></select></div><button class="btn" type="submit">Place order</button></form><div id="orderSuccess" class="panel mt hidden"></div></div>
+        <div class="panel"><h3>Order summary</h3><div id="checkoutSummary"></div><p class="muted">Orders are confirmed by phone/WhatsApp before preparation.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="policies"><div class="container"><div class="section-head"><div><span class="eyebrow">Trust elements</span><h2>Delivery, return, and support</h2></div></div><div class="trust-strip"><div class="trust-item"><b>Shipping</b><span>Cairo/Giza 1-3 business days, other governorates 3-5 business days.</span></div><div class="trust-item"><b>Returns</b><span>14-day eligible return, unused, original tags and invoice required.</span></div><div class="trust-item"><b>Payment</b><span>Cash on delivery first; card integration can be added later.</span></div><div class="trust-item"><b>Support</b><span>WhatsApp confirmation for orders and custom requests.</span></div></div></div></section>
+  </main>
+
+  <aside class="drawer" id="cartDrawer"><div class="drawer-backdrop"></div><div class="drawer-panel"><div class="drawer-head"><h3>Your bag</h3><button class="close-x" data-cart-close>×</button></div><div class="drawer-body" id="cartItems"></div><div class="drawer-foot"><div class="summary-row"><span>Subtotal</span><b id="cartSubtotal">EGP 0</b></div><div class="summary-row"><span>Shipping</span><b id="cartShipping">EGP 0</b></div><div class="summary-row total"><span>Total</span><b id="cartTotal">EGP 0</b></div><a href="#checkout" class="btn" style="width:100%;justify-content:center" data-cart-close>Checkout</a></div></div></aside>
+  <div class="modal" id="productModal"><div class="modal-card" id="productModalBody"></div></div>
+  <a class="whatsapp" id="whatsappFloat" href="#" target="_blank" rel="noreferrer">WhatsApp</a>
+  <div class="toast" id="toast"></div>
+
+  <footer class="footer"><div class="container footer-grid"><div><div class="brand"><span class="brand-mark" style="background:#fff;color:#111">AW</span><span>Atheel Wear</span></div><p>Modern clothing, custom printing, and tailoring services built for clear online ordering.</p><form id="newsletterForm"><div class="field"><label>Newsletter</label><input name="email" type="email" placeholder="email@example.com" required></div><button class="btn secondary" type="submit">Subscribe</button></form></div><div><h4>Shop</h4><a href="#shop">All Products</a><br><a href="#sale">Sale</a><br><a href="#custom">Custom Studio</a></div><div><h4>Help</h4><a href="#policies">Delivery & Returns</a><br><a href="admin.html">Admin Dashboard</a><br><a href="#checkout">Checkout</a></div><div><h4>Contact</h4><p>WhatsApp support<br>Cash on delivery<br>Egypt-wide shipping</p></div></div></footer>
+
+  <script src="assets/js/config.js"></script><script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "atheel-wear-fullstack",
+  "version": "1.1.0",
+  "description": "Atheel Wear full-stack clothing store with static storefront and Node.js API.",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "ADMIN_TOKEN=atheel-admin-2026 node backend/server.js",
+    "test": "cd backend && npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
